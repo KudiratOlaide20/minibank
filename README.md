@@ -1,3 +1,5 @@
+> My own notes, problems I hit, and improvement ideas: see [MY-NOTES.md](MY-NOTES.md)
+
 # 🏦 MiniBank: Docker Lab
 
 Welcome! This is a small banking app split into **4 separate apps**, each in its own Docker container.
