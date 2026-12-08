@@ -1,3 +1,4 @@
+# Notifier worker: waits for transfer messages on Redis and prints an SMS alert.
 """Background worker: waits for transactions on a Redis queue and sends alerts.
 
 It has no HTTP port. You only see it working through `docker logs`.
